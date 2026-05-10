@@ -1,0 +1,38 @@
+[
+    {
+        "nom": "joel",
+        "Fisic": -0.9976687691905326,
+        "Emotiu": 0.7818314824681903,
+        "Intelectual": -0.45822652172734485
+    },
+    {
+        "nom": "joel",
+        "Fisic": -1,
+        "Emotiu": 0.78,
+        "Intelectual": -0.46
+    },
+    {
+        "nom": "joel",
+        "Fisic": -1,
+        "Emotiu": 0.78,
+        "Intelectual": -0.46
+    },
+    {
+        "nom": "biel",
+        "Fisic": -0.64,
+        "Emotiu": -0.79,
+        "Intelectual": -0.95
+    },
+    {
+        "nom": "biel",
+        "Fisic": -0.64,
+        "Emotiu": -0.79,
+        "Intelectual": -0.95
+    },
+    {
+        "nom": "joel",
+        "Fisic": -0.01,
+        "Emotiu": -0.44,
+        "Intelectual": -1
+    }
+]
